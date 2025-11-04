@@ -1,0 +1,43 @@
+
+@font-face {
+    font-family:SpaceGrotesk;
+    src: url(../assets/SpaceGrotesk-VariableFont_wght.ttf);}
+
+
+section{ display:  flex ;
+
+header{display: flex; justify-content: end; width: 1395px; height: 5vh;
+     align-items: center;
+     gap: 50px; 
+    
+
+nav{padding:10px}}
+.MainPageImage{ width: 25%; height: 100vh;}
+.main{width: 100%; height: 95vh;display: flex; justify-content: center; align-items: center; }
+ justify-content: center; align-items: center; font-family:SpaceGrotesk ;
+}
+
+
+.formSectionContainer{display: flex;}
+
+.cardFront{ width: 450px; height: 250px; background-image: url(../assets/images/bg-card-front.png);
+background-repeat: no-repeat;padding: 20px;
+
+.cardFooter{display: flex; gap: 200px}
+font-family:SpaceGrotesk; color: white;}
+
+
+.cardBAck{ width: 450px; height: 250px; background-image:url(../assets/images/bg-card-back.png); background-repeat: no-repeat;padding: 0px 50px;
+display:flex; align-items: center;font-family:SpaceGrotesk; color: white;}
+
+
+form{
+    label{display: block; font-family:SpaceGrotesk;}
+    input{ height: 30px; width: 500px; border: solid lightgrey 1px ; border-radius: 5px; margin-top: 5px;margin-bottom: 5px; outline:none; padding:10px }
+    
+    button{ margin-top: 50px; height: 50px; width: 500px; font-family:SpaceGrotesk; color: white;border-radius: 5px; border: none; outline: none;background-color: hsl(278, 68%, 11%) }
+  
+
+}
+
+.homeButton{ margin-top: 50px; height: 20px; width: 50px; font-family:SpaceGrotesk; color: white;border-radius: 5px; border: none; outline: none;background-color: hsl(278, 68%, 11%); display: flex; align-items: center; justify-content: center;}
